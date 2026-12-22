@@ -22,7 +22,7 @@ I like building projects that turn real-world data into useful tools.
 | --- | --- | --- |
 | [**CommUnity**](https://github.com/ayushbhatta1/CommUnity) | Finds food, housing, health, job and clothing services near you, on a map and a list | Node.js · Express · Leaflet · OpenStreetMap |
 | [**Omni Health Lab**](https://github.com/ayushbhatta1/Omni-health) | Research prototype that sends text, images, audio and video through one multimodal API | React · TypeScript · FastAPI · PyTorch |
-| [**NBA Prop Pipeline**](https://github.com/ayushbhatta1/NBA-PLAYER-PREDICTION) | Scores NBA player prop lines with rule-based projections and ML models, then grades the results | Python · LightGBM · CatBoost |
+| [**NBA Prop Pipeline**](https://github.com/ayushbhatta1/NBA-PLAYER-PREDICTION) | Scores NBA player prop lines with rule-based projections and ML models, then grades the results | Python · XGBoost · LightGBM · CatBoost |
 | [**Tennis Match Research**](https://github.com/ayushbhatta1/Tennis-Game-Predication-Model-) | Compares ATP and WTA market odds with trained models, with a Flask dashboard and backtests | Python · XGBoost · PyTorch · Flask |
 
 ### Open source
