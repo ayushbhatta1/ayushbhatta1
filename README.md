@@ -27,7 +27,15 @@ I like building projects that turn real-world data into useful tools.
 
 ### Open source
 
-- [**jaeymo/classy**](https://github.com/jaeymo/classy): a Luau class library for Roblox. I contributed a pull request.
+**Merged**
+
+- [**nflverse/nflreadpy #77**](https://github.com/nflverse/nflreadpy/pull/77): validate config assignments and allow construction by field name
+- [**nflverse/nflreadpy #78**](https://github.com/nflverse/nflreadpy/pull/78): use one season start for current week and current season
+
+**Open, in review**
+
+- [**shakedzy/dython #185**](https://github.com/shakedzy/dython/pull/185): fix `correlation_ratio` precision
+- [**jaeymo/classy #26**](https://github.com/jaeymo/classy/pull/26): skip encoding empty metadata tables (Luau, Roblox)
 
 ### Toolbox
 
